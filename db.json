@@ -1,0 +1,152 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "Santiago Cabrejo",
+      "email": "admin@ingsistemas.com",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "rol": "Administrador",
+      "estado": "Activo"
+    },
+    {
+      "id": "2",
+      "nombre": "Laura Gómez",
+      "email": "cajero@ingsistemas.com",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "rol": "Cajero",
+      "estado": "Activo"
+    }
+  ],
+  "productos": [
+    {
+      "id": "1",
+      "codigo": "ING-001",
+      "nombre": "Tarjeta Gráfica NVIDIA RTX 4060 8GB",
+      "categoria": "Tarjetas Gráficas",
+      "precioCompra": 1250000,
+      "precioVenta": 1580000,
+      "stock": 8,
+      "stockMinimo": 3
+    },
+    {
+      "id": "2",
+      "codigo": "ING-002",
+      "nombre": "Monitor Gamer LG UltraGear 24\" 144Hz",
+      "categoria": "Monitores",
+      "precioCompra": 620000,
+      "precioVenta": 790000,
+      "stock": 12,
+      "stockMinimo": 4
+    },
+    {
+      "id": "3",
+      "codigo": "ING-003",
+      "nombre": "Teclado Mecánico Redragon Kumara K552 RGB",
+      "categoria": "Teclados",
+      "precioCompra": 135000,
+      "precioVenta": 185000,
+      "stock": 15,
+      "stockMinimo": 5
+    },
+    {
+      "id": "4",
+      "codigo": "ING-004",
+      "nombre": "Mouse Logitech G502 Hero Gaming",
+      "categoria": "Mouse",
+      "precioCompra": 160000,
+      "precioVenta": 220000,
+      "stock": 2,
+      "stockMinimo": 5
+    },
+    {
+      "id": "5",
+      "codigo": "ING-005",
+      "nombre": "Diadema HyperX Cloud Stinger 2",
+      "categoria": "Accesorios",
+      "precioCompra": 140000,
+      "precioVenta": 195000,
+      "stock": 10,
+      "stockMinimo": 3
+    }
+  ],
+  "ventas": [
+    {
+      "id": "1",
+      "fecha": "2026-12-10 09:15",
+      "cliente": "Carlos Mendoza",
+      "documentoCliente": "1020458963",
+      "vendedor": "Santiago Cabrejo",
+      "metodoPago": "Transferencia",
+      "items": [
+        {
+          "productoId": "3",
+          "nombre": "Teclado Mecánico Redragon Kumara K552 RGB",
+          "cantidad": 1,
+          "precioUnitario": 185000,
+          "subtotal": 185000
+        },
+        {
+          "productoId": "4",
+          "nombre": "Mouse Logitech G502 Hero Gaming",
+          "cantidad": 1,
+          "precioUnitario": 220000,
+          "subtotal": 220000
+        }
+      ],
+      "total": 405000
+    },
+    {
+      "id": "2",
+      "fecha": "2026-12-10 10:02",
+      "cliente": "Mostrador General",
+      "documentoCliente": "222222222",
+      "vendedor": "Laura Gómez",
+      "metodoPago": "Efectivo",
+      "items": [
+        {
+          "productoId": "2",
+          "nombre": "Monitor Gamer LG UltraGear 24\" 144Hz",
+          "cantidad": 1,
+          "precioUnitario": 790000,
+          "subtotal": 790000
+        }
+      ],
+      "total": 790000
+    }
+  ],
+  "movimientosCaja": [
+    {
+      "id": "1",
+      "fecha": "2026-12-10 08:00",
+      "tipo": "Apertura",
+      "concepto": "Base inicial de caja día",
+      "monto": 300000,
+      "usuario": "Santiago Cabrejo"
+    },
+    {
+      "id": "2",
+      "fecha": "2026-12-10 09:15",
+      "tipo": "Ingreso",
+      "concepto": "Venta #1 - Carlos Mendoza",
+      "monto": 405000,
+      "usuario": "Santiago Cabrejo"
+    },
+    {
+      "id": "3",
+      "fecha": "2026-12-10 10:02",
+      "tipo": "Ingreso",
+      "concepto": "Venta #2 - Mostrador General",
+      "monto": 790000,
+      "usuario": "Laura Gómez"
+    },
+    {
+      "id": "4",
+      "fecha": "2026-12-10 10:15",
+      "tipo": "Egreso",
+      "concepto": "Compra papelería y rollos térmicos POS",
+      "monto": 35000,
+      "usuario": "Santiago Cabrejo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
